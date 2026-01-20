@@ -1,0 +1,188 @@
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.del-soldout {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid #000;
+}
+
+.product-table th {
+  background-color: #f9f9f9;
+  padding: 15px;
+  font-size: 13px;
+  border-bottom: 1px solid #eee;
+}
+
+.product-table td {
+  padding: 20px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  font-size: 13px;
+}
+
+.prod-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-align: left;
+}
+
+.img-wrap {
+  position: relative;
+  width: 80px;
+  height: auto;
+  overflow: hidden;
+}
+
+.img-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.out-of-stock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.img-wrap:hover .out-of-stock-overlay {
+  opacity: 1;
+}
+
+.sold-out-row {
+  opacity: 0.5;
+}
+
+.p-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.p-opt,
+.p-size {
+  color: #888;
+  font-size: 12px;
+}
+
+.table-qty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.table-qty input {
+  width: 40px;
+  text-align: center;
+  border: 1px solid #ddd;
+  height: 28px;
+  border-radius: 4px;
+}
+
+.table-qty button {
+  width: 50px;
+  height: 28px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.change-btn {
+  padding: 0 10px;
+  height: 28px;
+  font-size: 11px;
+  border: 1px solid #ddd;
+  background: #fff;
+  margin-left: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.calc-box {
+  margin-top: 30px;
+  padding: 20px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #eee;
+}
+
+.calc-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.final-total {
+  font-weight: bold;
+  font-size: 16px;
+  margin-left: 20px;
+}
+
+.list-footer-btns {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.list-footer-btns button {
+  width: 200px;
+  height: 50px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.white-btn {
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.orange-btn {
+  background: #e65d22;
+  color: #fff;
+  border: none;
+}
+
+.black-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+}

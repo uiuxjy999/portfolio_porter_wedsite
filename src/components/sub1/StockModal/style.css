@@ -1,0 +1,131 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.option-popup {
+  background: #fff;
+  width: 400px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.option-row {
+  margin-bottom: 20px;
+}
+.option-row label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.option-row select {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #ddd;
+  background-color: #f9f9f9;
+  padding: 0 10px;
+}
+
+.qty-box {
+  display: flex;
+  border: 1px solid #eee;
+  width: 200px;
+  height: 40px;
+  background-color: #f9f9f9;
+}
+.qty-box button {
+  flex: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+.qty-box input {
+  width: 60px;
+  border: none;
+  background: none;
+  text-align: center;
+  font-weight: bold;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  margin-top: 10px;
+}
+.total-price {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.popup-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.popup-footer.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart-btn {
+  height: 45px;
+  border: 1px solid #333;
+  background: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+.buy-btn {
+  height: 45px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reorder-info {
+  margin-bottom: 25px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.product-name-label {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.waiting-count {
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  color: #666;
+}
+.waiting-count strong {
+  color: #e65d22;
+}

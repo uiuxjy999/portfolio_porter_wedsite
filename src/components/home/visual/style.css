@@ -1,0 +1,43 @@
+.visual {
+  width: 100%;
+  padding: 40px 0;
+}
+
+.visual .inner {
+  width: 1400px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.visual .inner img {
+  width: 100%;
+  display: block;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #000;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: #000;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  background: #e65d22;
+  opacity: 1;
+}
+
+.swiper-horizontal > .swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 20px;
+}

@@ -1,0 +1,108 @@
+.sub2-page {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.page-header {
+  margin-bottom: 60px;
+  text-align: left;
+}
+
+.main-title {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.title-line {
+  width: 100%;
+  height: 1px;
+  background-color: #eee;
+}
+
+.space-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.space-sidebar {
+  width: 220px;
+  flex-shrink: 0;
+}
+.space-sidebar.cart-tab,
+.space-sidebar.wish-tab,
+.space-sidebar.recent-tab {
+  margin-top: 100px;
+}
+.space-sidebar.reorder-tab {
+  margin-top: 70px;
+}
+
+.space-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.space-sidebar li {
+  padding: 15px 20px;
+  font-size: 14px;
+  color: #888;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #eee;
+  transition: all 0.2s;
+}
+
+.space-sidebar li:last-child {
+  border-bottom: none;
+}
+
+.space-sidebar li.active {
+  background-color: #000;
+  color: #fff;
+}
+
+.menu-icon {
+  width: 18px;
+  height: auto;
+  filter: grayscale(100%) opacity(0.6);
+  transition: all 0.2s;
+}
+
+.space-sidebar li.active .menu-icon {
+  filter: invert(41%) sepia(95%) saturate(2068%) hue-rotate(346deg)
+    brightness(96%) contrast(96%);
+  opacity: 1;
+}
+
+.space-content {
+  flex: 1;
+}
+
+.tab-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.reorder-view {
+  border: 1px solid #dbdbdb;
+  border-radius: 20px;
+  padding: 60px;
+  margin-top: 40px;
+  background-color: #fff;
+}
+
+.reorder-form {
+  margin-bottom: 80px;
+}
